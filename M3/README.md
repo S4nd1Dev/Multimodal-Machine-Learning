@@ -1,6 +1,6 @@
 # M3 · Uji kasus sulit (Kelompok 09 · vegapunk)
 
-IF25-40304 Pembelajaran Mesin Multimodal · Ganjil 2026/2027
+IF25-40304 Pembelajaran Mesin Multimodal Ganjil 2026/2027
 
 Uji kasus sulit untuk sistem pencarian gambar dan teks pada SEA-VL subset Indonesia.
 Encoder pra-latih dibekukan (hanya inferensi), CPU saja. Tidak ada pelatihan, tidak ada
